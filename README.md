@@ -1,3 +1,10 @@
+<!-- PAI-SG-LINKS:BEGIN -->
+## Project Links
+
+- [Project Portal](https://statera-workshop.github.io/#repo-seg_instance_yolo_yolov8seg)
+- [Statera Workshop Portal](https://statera-workshop.github.io/)
+<!-- PAI-SG-LINKS:END -->
+
 # SEG_Instance_YOLO_YOLOv8Seg
 
 **YOLOv8-seg - instance segmentation (YOLO) - training and test evaluation**
